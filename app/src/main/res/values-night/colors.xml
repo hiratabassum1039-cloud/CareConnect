@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_blush">#513440</color>
+    <color name="deep_plum">#F2E7EB</color>
+    <color name="screen_background">#21191D</color>
+    <color name="card_background">#30262B</color>
+    <color name="text_primary">#F2E7EB</color>
+    <color name="text_secondary">#C9B6BF</color>
+    <color name="text_hint">#A9959E</color>
+    <color name="border_color">#504049</color>
+    <color name="divider_color">#493841</color>
+    <color name="input_background">#30262B</color>
+    <color name="icon_background">#513440</color>
+</resources>

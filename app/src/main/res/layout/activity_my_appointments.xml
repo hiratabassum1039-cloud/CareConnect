@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:orientation="vertical" android:layoutDirection="locale">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="20dp" android:paddingTop="18dp" android:paddingEnd="20dp" android:paddingBottom="12dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/my_appointments_title" android:textColor="@color/deep_plum" android:textSize="23sp" android:textStyle="bold" />
+            <ImageButton android:id="@+id/btnRefreshAppointments" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_home_circle" android:contentDescription="@string/refresh_appointments" android:padding="12dp" android:src="@drawable/ic_calendar_check" app:tint="@color/dusty_rose" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <ScrollView android:id="@+id/appointmentsScroll" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="18dp">
+                <LinearLayout android:id="@+id/appointmentsContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cardAppointmentsEmpty" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:visibility="gone" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="16dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                        <TextView android:id="@+id/tvAppointmentsEmpty" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="@string/no_appointments" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                    </com.google.android.material.card.MaterialCardView>
+                    <TextView android:id="@+id/tvUpcomingHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/upcoming" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold" android:visibility="gone" />
+                    <LinearLayout android:id="@+id/upcomingAppointmentsList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                    <TextView android:id="@+id/tvPastHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/past_appointments" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold" android:visibility="gone" />
+                    <LinearLayout android:id="@+id/pastAppointmentsList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                    <TextView android:id="@+id/tvOtherHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/other_appointments" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold" android:visibility="gone" />
+                    <LinearLayout android:id="@+id/otherAppointmentsList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                </LinearLayout>
+            </ScrollView>
+            <LinearLayout android:id="@+id/appointmentsLoading" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:visibility="gone">
+                <ProgressBar android:layout_width="40dp" android:layout_height="40dp" android:indeterminateTint="@color/dusty_rose" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/loading_appointments" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/appointmentsError" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:padding="24dp" android:visibility="gone">
+                <TextView android:id="@+id/tvAppointmentsError" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnRetryAppointments" style="@style/CareConnect.SecondaryButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="16dp" android:text="@string/try_again" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <include layout="@layout/layout_bottom_navigation" />
+</LinearLayout>

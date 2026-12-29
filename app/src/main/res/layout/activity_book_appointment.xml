@@ -1,0 +1,132 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/screen_background">
+    <!--  Main Scroll Area  -->
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <!--  Top Header  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <ImageButton android:id="@+id/btnBack" android:layout_width="43dp" android:layout_height="43dp" android:background="@drawable/bg_home_circle" android:src="@drawable/ic_arrow_back" android:padding="12dp" android:contentDescription="@string/back" app:tint="@color/deep_plum"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:layout_marginEnd="35dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_appointment_title" android:textColor="@color/deep_plum" android:textSize="18sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/book_appointment_subtitle" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <!--  Progress Section  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25dp" android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/appointment_details" android:textColor="@color/deep_plum" android:textSize="14sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/step_02_of_03" android:textColor="@color/dusty_rose" android:textSize="10sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="5dp" android:layout_marginTop="10dp" android:orientation="horizontal" android:background="@drawable/bg_home_circle">
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.65" android:background="@drawable/bg_appointment_gradient"/>
+                    <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.35"/>
+                </LinearLayout>
+            </LinearLayout>
+            <!--  Selected Doctor  -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="27dp" android:text="@string/selected_specialist" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold"/>
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardSelectedDoctor" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="13dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="19dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="15dp">
+            <TextView android:layout_width="75dp" android:layout_height="85dp" android:background="@color/light_blush" android:gravity="center" android:text="👩‍⚕️" android:textSize="42sp" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="13dp" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/tvSelectedDoctorName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dr. Jennifer Smith" android:textColor="@color/deep_plum" android:textSize="15sp" android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvSelectedDoctorSpeciality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Cardiologist" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="@string/doctor_experience" android:textColor="@color/dusty_rose" android:textSize="11sp" android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvChangeDoctor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="@string/change_specialist" android:textColor="@color/dusty_rose" android:textSize="11sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp" android:contentDescription="@string/selected_doctor" android:src="@drawable/ic_check" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Date Selection  -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="27dp" android:text="@string/choose_date" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/select_suitable_day" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:scrollbars="none">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/dateOne" android:layout_width="65dp" android:layout_height="82dp" android:layout_marginEnd="9dp" app:cardBackgroundColor="@color/dusty_rose" app:cardCornerRadius="15dp" app:cardElevation="1dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAT" android:textColor="@color/white" android:textSize="10sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="20" android:textColor="@color/white" android:textSize="23sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dec" android:textColor="@color/white" android:textSize="10sp"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/dateTwo" android:layout_width="65dp" android:layout_height="82dp" android:layout_marginEnd="9dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="15dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SUN" android:textColor="@color/text_secondary" android:textSize="10sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="21" android:textColor="@color/deep_plum" android:textSize="23sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dec" android:textColor="@color/text_secondary" android:textSize="10sp"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/dateThree" android:layout_width="65dp" android:layout_height="82dp" android:layout_marginEnd="9dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="15dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MON" android:textColor="@color/text_secondary" android:textSize="10sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="22" android:textColor="@color/deep_plum" android:textSize="23sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dec" android:textColor="@color/text_secondary" android:textSize="10sp"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/dateFour" android:layout_width="65dp" android:layout_height="82dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="15dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TUE" android:textColor="@color/text_secondary" android:textSize="10sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="23" android:textColor="@color/deep_plum" android:textSize="23sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dec" android:textColor="@color/text_secondary" android:textSize="10sp"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            </HorizontalScrollView>
+            <!--  Time Selection  -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="27dp" android:text="@string/available_time_slots" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/choose_preferred_time" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            <!--  Morning  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/morning" android:textColor="@color/deep_plum" android:textSize="13sp" android:textStyle="bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/timeOne" android:layout_width="0dp" android:layout_height="43dp" android:layout_weight="1" android:layout_marginEnd="5dp" app:cardBackgroundColor="@color/dusty_rose" app:cardCornerRadius="11dp" app:cardElevation="1dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="09:00 AM" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold"/>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/timeTwo" android:layout_width="0dp" android:layout_height="43dp" android:layout_weight="1" android:layout_marginHorizontal="5dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="11dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="10:30 AM" android:textColor="@color/deep_plum" android:textSize="11sp"/>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/timeThree" android:layout_width="0dp" android:layout_height="43dp" android:layout_weight="1" android:layout_marginStart="5dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="11dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="11:30 AM" android:textColor="@color/deep_plum" android:textSize="11sp"/>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <!--  Afternoon  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="@string/afternoon" android:textColor="@color/deep_plum" android:textSize="13sp" android:textStyle="bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/timeFour" android:layout_width="0dp" android:layout_height="43dp" android:layout_weight="1" android:layout_marginEnd="5dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="11dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="02:00 PM" android:textColor="@color/deep_plum" android:textSize="11sp"/>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/timeFive" android:layout_width="0dp" android:layout_height="43dp" android:layout_weight="1" android:layout_marginHorizontal="5dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="11dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="03:30 PM" android:textColor="@color/deep_plum" android:textSize="11sp"/>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/timeSix" android:layout_width="0dp" android:layout_height="43dp" android:layout_weight="1" android:layout_marginStart="5dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="11dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="04:30 PM" android:textColor="@color/deep_plum" android:textSize="11sp"/>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <!--  Consultation Type  -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="27dp" android:text="@string/consultation_type" android:textColor="@color/deep_plum" android:textSize="17sp" android:textStyle="bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/cardInPerson" android:layout_width="0dp" android:layout_height="90dp" android:layout_weight="1" android:layout_marginEnd="6dp" app:cardBackgroundColor="@color/light_blush" app:cardCornerRadius="15dp" app:cardElevation="1dp" app:strokeColor="@color/dusty_rose" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                        <ImageView android:layout_width="25dp" android:layout_height="25dp" android:contentDescription="@string/in_person_short" android:src="@drawable/ic_clinic" app:tint="@color/dusty_rose" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/in_person_short" android:textColor="@color/deep_plum" android:textSize="12sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/cardOnline" android:layout_width="0dp" android:layout_height="90dp" android:layout_weight="1" android:layout_marginStart="6dp" app:cardBackgroundColor="@color/card_background" app:cardCornerRadius="15dp" app:cardElevation="1dp" app:strokeColor="@color/border_color" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                        <ImageView android:layout_width="25dp" android:layout_height="25dp" android:contentDescription="@string/online_consultation" android:src="@drawable/ic_video" app:tint="@color/dusty_rose" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/online_short" android:textColor="@color/deep_plum" android:textSize="12sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <!--  Bottom Space  -->
+            <View android:layout_width="match_parent" android:layout_height="15dp"/>
+        </LinearLayout>
+    </ScrollView>
+    <!--  Bottom Booking Button  -->
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/card_background" app:cardElevation="1dp" app:cardCornerRadius="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/consultation_fee" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+                <TextView android:id="@+id/tvConsultationFee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/fee_to_be_confirmed" android:textColor="@color/deep_plum" android:textSize="19sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnContinueBooking" style="@style/CareConnect.PrimaryButton" android:layout_width="175dp" android:layout_height="54dp" android:text="@string/continue_booking"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

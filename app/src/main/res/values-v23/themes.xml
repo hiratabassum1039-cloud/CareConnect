@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CareConnect"
+        parent="Base.Theme.CareConnect">
+
+        <!-- System Bars -->
+        <item name="android:statusBarColor">@color/screen_background</item>
+        <item name="android:navigationBarColor">@color/white</item>
+
+        <!-- Light System Icons -->
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Window Background -->
+        <item name="android:windowBackground">@color/screen_background</item>
+
+    </style>
+
+</resources>

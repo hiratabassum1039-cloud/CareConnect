@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Brand Colors -->
+    <color name="dusty_rose">#B65C78</color>
+    <color name="light_blush">#F5E5E9</color>
+    <color name="deep_plum">#492C3B</color>
+
+    <!-- Background Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="screen_background">#F8F6F7</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#492C3B</color>
+    <color name="text_secondary">#806B75</color>
+    <color name="text_hint">#A9959E</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- UI Colors -->
+    <color name="border_color">#EADCE1</color>
+    <color name="divider_color">#F0E7EB</color>
+    <color name="input_background">#FBF7F9</color>
+    <color name="icon_background">#F5E5E9</color>
+
+    <!-- Status Colors -->
+    <color name="success">#38866B</color>
+    <color name="warning">#D69A47</color>
+    <color name="error">#C64D61</color>
+
+    <!-- Compatibility Colors -->
+    <color name="purple_200">#F5E5E9</color>
+    <color name="purple_500">#B65C78</color>
+    <color name="purple_700">#492C3B</color>
+    <color name="teal_200">#D9C4CC</color>
+    <color name="teal_700">#806B75</color>
+    <color name="black">#000000</color>
+
+</resources>

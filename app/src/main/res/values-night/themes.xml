@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.CareConnect"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/dusty_rose</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/deep_plum</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="colorSurface">@color/card_background</item>
+        <item name="colorOnSurface">@color/deep_plum</item>
+
+        <item name="android:colorBackground">@color/screen_background</item>
+        <item name="colorOnBackground">@color/deep_plum</item>
+
+        <item name="android:statusBarColor">@color/screen_background</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="android:fontFamily">sans</item>
+
+    </style>
+
+    <style name="Theme.CareConnect"
+        parent="Base.Theme.CareConnect" />
+
+</resources>

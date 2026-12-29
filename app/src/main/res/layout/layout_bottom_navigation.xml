@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomNavigation"
+    android:layout_width="match_parent"
+    android:layout_height="68dp"
+    android:background="@color/card_background"
+    android:elevation="2dp"
+    android:gravity="center"
+    android:orientation="vertical" android:layoutDirection="locale">
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border_color" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:orientation="horizontal" android:paddingStart="5dp" android:paddingEnd="5dp">
+        <LinearLayout android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navIconHome" android:layout_width="23dp" android:layout_height="23dp" android:contentDescription="@string/nav_home" android:src="@drawable/ic_home" />
+            <TextView android:id="@+id/navLabelHome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/nav_home" android:textColor="@color/dusty_rose" android:textSize="10sp" android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navAppointments" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navIconAppointments" android:layout_width="23dp" android:layout_height="23dp" android:contentDescription="@string/nav_appointments" android:src="@drawable/ic_calendar_check" />
+            <TextView android:id="@+id/navLabelAppointments" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/nav_appointments" android:textColor="@color/text_secondary" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navDoctors" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navIconDoctors" android:layout_width="23dp" android:layout_height="23dp" android:contentDescription="@string/nav_doctors" android:src="@drawable/ic_doctor" />
+            <TextView android:id="@+id/navLabelDoctors" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/nav_doctors" android:textColor="@color/text_secondary" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navMessages" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navIconMessages" android:layout_width="23dp" android:layout_height="23dp" android:contentDescription="@string/nav_messages" android:src="@drawable/ic_message_circle" />
+            <TextView android:id="@+id/navLabelMessages" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/nav_messages" android:textColor="@color/text_secondary" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navIconProfile" android:layout_width="23dp" android:layout_height="23dp" android:contentDescription="@string/profile" android:src="@drawable/ic_user_round" />
+            <TextView android:id="@+id/navLabelProfile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/profile" android:textColor="@color/text_secondary" android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
