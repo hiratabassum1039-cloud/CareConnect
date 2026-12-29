@@ -51,15 +51,9 @@ Users can create an account, book and review appointments, manage their schedule
 
 ## App Screenshots
 
-\<p align="center">   \<img src="./screenshots-careconnect/splash.png" width="220" alt="Splash Screen"/>   \<img src="./screenshots-careconnect/onboarding.png" width="220" alt="Onboarding Screen"/> \</p>
-
-\<p align="center">   \<img src="./screenshots-careconnect/login.png" width="220" alt="Login Screen"/>   \<img src="./screenshots-careconnect/home.png" width="220" alt="Home Screen"/> \</p>
-
-\<p align="center">   \<img src="./screenshots-careconnect/no-messages.png" width="220" alt="Messages Screen"/>   \<img src="./screenshots-careconnect/profile.png" width="220" alt="Profile Screen"/> \</p>
-
-\<p align="center">   \<img src="./screenshots-careconnect/appointments.png" width="220" alt="Appointments Screen"/>   \<img src="./screenshots-careconnect/book-appointment.png" width="220" alt="Book Appointment Screen"/> \</p>
-
-\<p align="center">   \<img src="./screenshots-careconnect/review-appointment.png" width="220" alt="Review Appointment Screen"/>   \<img src="./screenshots-careconnect/confirmed.png" width="220" alt="Appointment Confirmed Screen"/> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/splash.png" width="220" alt="CareConnect Splash Screen">
+</p>
 
 ## Setup & Installation
 
