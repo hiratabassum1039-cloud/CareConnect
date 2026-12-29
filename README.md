@@ -51,50 +51,65 @@ Users can create an account, book and review appointments, manage their schedule
 
 ## App Screenshots
 
-### Splash Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/splash.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/splash.png)" width="250" alt="Splash Screen"/> </p>
-
-### Onboarding Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/onboarding.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/onboarding.png)" width="250" alt="Onboarding Screen"/> </p>
-
-### Login Screen
+### 1. Splash Screen
 
 <p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/login.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/login.png)" width="250" alt="Login Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/splash.png" width="250" alt="Splash Screen">
 </p>
 
-### Home Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/home.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/home.png)" width="250" alt="Home Screen"/> </p>
-
-### Messages Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/no-messages.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/no-messages.png)" width="250" alt="Messages Screen"/> </p>
-
-### Profile Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/profile.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/profile.png)" width="250" alt="Profile Screen"/> </p>
-
-### Appointments Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/appointments.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/appointments.png)" width="250" alt="Appointments Screen"/> </p>
-
-### Book Appointment Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/book-appointment.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/book-appointment.png)" width="250" alt="Book Appointment Screen"/> </p>
-
-### Review Appointment Screen
-
-<p align="center">   \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/review-appointment.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/review-appointment.png)" width="250" alt="Review Appointment Screen"/> \</p>
-
-### Appointment Confirmation Screen
+### 2. Onboarding Screen
 
 <p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/confirmed.png](https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/confirmed.png)" width="250" alt="Appointment Confirmation Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/onboarding.png" width="250" alt="Onboarding Screen">
 </p>
 
+### 3. Login Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/login.png" width="250" alt="Login Screen">
+</p>
+
+### 4. Home Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/home.png" width="250" alt="Home Screen">
+</p>
+
+### 5. Messages Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/no-messages.png" width="250" alt="Messages Screen">
+</p>
+
+### 6. Profile Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/profile.png" width="250" alt="Profile Screen">
+</p>
+
+### 7. Appointments Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/appointments.png" width="250" alt="Appointments Screen">
+</p>
+
+### 8. Book Appointment Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/book-appointment.png" width="250" alt="Book Appointment Screen">
+</p>
+
+### 9. Review Appointment Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/review-appointment.png" width="250" alt="Review Appointment Screen">
+</p>
+
+### 10. Appointment Confirmation Screen
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/confirmed.png" width="250" alt="Appointment Confirmation Screen">
+</p>
 
 ## Setup & Installation
 
