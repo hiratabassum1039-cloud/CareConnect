@@ -52,7 +52,28 @@ Users can create an account, book and review appointments, manage their schedule
 ## App Screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/splash.png" width="220" alt="CareConnect Splash Screen">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/splash.png" width="220" alt="Splash Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/onboarding.png" width="220" alt="Onboarding Screen"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/login.png" width="220" alt="Login Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/home.png" width="220" alt="Home Screen"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/no-messages.png" width="220" alt="Messages Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/profile.png" width="220" alt="Profile Screen"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/appointments.png" width="220" alt="Appointments Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/book-appointment.png" width="220" alt="Book Appointment Screen"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/review-appointment.png" width="220" alt="Review Appointment Screen"/>
+  <img src="https://raw.githubusercontent.com/hiratabassum1039-cloud/CareConnect/main/screenshots-careconnect/confirmed.png" width="220" alt="Appointment Confirmed Screen"/>
 </p>
 
 ## Setup & Installation
